@@ -2,6 +2,8 @@
 
 Security incidents against humanitarian aid workers, 1997–2024.
 
+![Night Ops dashboard design: incidents, victims by staff type, map and attack heatmap](design/night_ops_design.png)
+
 - **Dataset:** [Aid Worker Security Incidents 1997–2024](https://www.kaggle.com/) (Kaggle, CC0), sourced from the Aid Worker Security Database (AWSD). 4,153 incidents × 43 columns, spanning 94 countries/territories.
 - **Tools:** SQL (SQLite) for cleaning and analysis, Python for loading and chart generation, Power BI for the dashboard.
 
@@ -14,6 +16,10 @@ Security incidents against humanitarian aid workers, 1997–2024.
 - **The road is the most dangerous place.** 37% of victims were attacked on the road and 36% in ambushes.
 - **Weapon type decides survival odds.** Kidnapping affects the most people (2,294) but kills 9% of them; shootings kill 59%; explosive weapons kill 52%.
 - **Reporting gaps remain.** The perpetrator is unknown for 48% of victims and the motive for 45% of incidents.
+
+![Aid workers affected and killed per year, 1997–2024](report/figures/fig1_trend.png)
+
+![Aid workers affected and killed by type of attack](report/figures/fig3_attack.png)
 
 ## Data cleaning (SQL)
 
@@ -36,6 +42,8 @@ Two finished design directions, both built on the same cleaned model:
 
 - **B — Night Ops:** a dark, high-contrast operational briefing style.
 - **C — Field Journal:** a lighter, editorial report style.
+
+![Field Journal dashboard design: trend, countries, attack types and organisations](design/field_journal_design.png)
 
 Open either `.pbip` file in Power BI Desktop to explore.
 
