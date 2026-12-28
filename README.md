@@ -2,7 +2,9 @@
 
 Security incidents against humanitarian aid workers, 1997–2024.
 
-![Night Ops dashboard design: incidents, victims by staff type, map and attack heatmap](design/night_ops_design.png)
+**[Open the live Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)**
+
+[![Field Journal dashboard design: trend, countries, attack types and organisations](design/field_journal_design.png)](https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)
 
 - **Dataset:** [Aid Worker Security Incidents 1997–2024](https://www.kaggle.com/) (Kaggle, CC0), sourced from the Aid Worker Security Database (AWSD). 4,153 incidents × 43 columns, spanning 94 countries/territories.
 - **Tools:** SQL (SQLite) for cleaning and analysis, Python for loading and chart generation, Power BI for the dashboard.
@@ -43,7 +45,7 @@ Two finished design directions, both built on the same cleaned model:
 - **B — Night Ops:** a dark, high-contrast operational briefing style.
 - **C — Field Journal:** a lighter, editorial report style.
 
-![Field Journal dashboard design: trend, countries, attack types and organisations](design/field_journal_design.png)
+![Night Ops dashboard design: incidents, victims by staff type, map and attack heatmap](design/night_ops_design.png)
 
 Open either `.pbip` file in Power BI Desktop to explore.
 
