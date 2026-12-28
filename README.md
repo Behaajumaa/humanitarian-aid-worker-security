@@ -1,8 +1,10 @@
+<img src="brand/header.webp" width="100%" alt="Aid worker security: local staff carry the risk. 89% of aid workers affected were national staff.">
+
 # Who Protects the Protectors? — Humanitarian Aid Worker Security Analysis
 
 Security incidents against humanitarian aid workers, 1997–2024.
 
-**[Open the live Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)**
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9"><img src="brand/button-live-dashboard.png" width="260" alt="Open the live Power BI dashboard"></a>
 
 [![Field Journal dashboard design: trend, countries, attack types and organisations](design/field_journal_design.png)](https://app.powerbi.com/view?r=eyJrIjoiZDk4ZmI5ZDYtZTgyNy00YjkyLWJlNDAtNWI1NTg5YzI1NzBjIiwidCI6ImJiYjhjYzEzLTBkOTctNDY1Ny04YTk2LTc2Y2Y5MmRkNzUyOSJ9)
 
@@ -32,7 +34,7 @@ The raw CSV was loaded into SQLite with every column stored as text on import �
 ```
 data/raw/      original Kaggle download (untouched)
 data/clean/    cleaned fact/dimension tables + the full data-quality log
-scripts/       Python load script + SQL cleaning and analysis queries
+scripts/       Python load script + SQL cleaning and analysis queries + README figures
 report/        full write-up (Aid_Worker_Security_Report.docx) + chart figures
 design/        design exploration notes and the options overview
 powerbi/       two finished Power BI report variants (see below)
@@ -53,5 +55,10 @@ Open either `.pbip` file in Power BI Desktop to explore.
 
 The complete write-up — methodology, every cleaning step, and the full set of findings — is in [`report/Aid_Worker_Security_Report.docx`](report/Aid_Worker_Security_Report.docx).
 
+Prepared November 2026
+
 ---
-Prepared by Behaa Jumaa · November 2026
+
+<a href="https://behaajumaa.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/mark-dark.svg"><img src="brand/mark-light.svg" width="28" alt="Behaa Jumaa logo"></picture></a>
+
+**Behaa Jumaa**, data analyst. [Portfolio](https://behaajumaa.github.io/) · [LinkedIn](https://www.linkedin.com/in/behaa-jumaa/) · [More projects](https://github.com/Behaajumaa)
